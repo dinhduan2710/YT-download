@@ -16,6 +16,8 @@ downloadYT/
 
 ---
 
+> 🪟 Dùng Windows 11 và muốn cài từ đầu? Xem [INSTALL-WINDOWS.md](INSTALL-WINDOWS.md).
+
 ## 🚀 Usage Guide
 
 ### 1. Install required library
